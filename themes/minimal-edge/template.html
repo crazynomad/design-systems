@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Edge Template</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #18181b;
+      --green: #00ff88;
+      --white: #ffffff;
+      --bg: #fafafa;
+      --gray: #71717a;
+      --light-gray: #e4e4e7;
+      --dark-gray: #52525b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'DM Sans', 'Noto Sans SC', sans-serif;
+      background: var(--bg);
+      color: var(--black);
+      line-height: 1.6;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px;
+    }
+
+    /* Typography */
+    h1 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 16px;
+      color: var(--dark-gray);
+      margin-bottom: 16px;
+    }
+
+    /* Accent text */
+    .accent {
+      color: var(--green);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card.highlight {
+      background: var(--black);
+      border-color: var(--black);
+      color: var(--white);
+    }
+
+    .card.highlight p {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--green);
+      color: var(--black);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--light-gray);
+      color: var(--black);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--black);
+    }
+
+    /* Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    /* Quote box */
+    .quote-box {
+      background: var(--white);
+      border-left: 4px solid var(--green);
+      padding: 20px 24px;
+      border-radius: 0 12px 12px 0;
+    }
+
+    /* Tags */
+    .tag {
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      background: var(--bg);
+      border-radius: 999px;
+      color: var(--gray);
+    }
+
+    .tag.active {
+      background: var(--green);
+      color: var(--black);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Minimal Edge <span class="accent">Template</span></h1>
+    <p>极简先锋设计风格模板，可直接复制使用。</p>
+
+    <div class="quote-box" style="margin: 32px 0;">
+      <p style="margin: 0; font-size: 18px;">
+        简约而不简单，<strong class="accent">专业且高效</strong>
+      </p>
+    </div>
+
+    <div class="grid-3" style="margin-top: 32px;">
+      <div class="card">
+        <h3>Card Title</h3>
+        <p>Regular card with white background and subtle border.</p>
+        <span class="tag">Tag</span>
+      </div>
+      <div class="card">
+        <h3>Another Card</h3>
+        <p>Keep content concise and focused.</p>
+        <span class="tag active">Active</span>
+      </div>
+      <div class="card highlight">
+        <h3>Highlight Card</h3>
+        <p>Dark background for emphasis and contrast.</p>
+        <button class="btn btn-primary" style="margin-top: 12px;">
+          <i class="ri-arrow-right-line"></i> Action
+        </button>
+      </div>
+    </div>
+
+    <div style="margin-top: 32px; display: flex; gap: 12px;">
+      <button class="btn btn-primary">Primary Button</button>
+      <button class="btn btn-outline">Outline Button</button>
+    </div>
+  </div>
+</body>
+</html>

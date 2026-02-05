@@ -1,0 +1,62 @@
+/**
+ * Minimal Edge / 极简先锋
+ * Design System Variables
+ */
+
+:root {
+  /* Primary Colors */
+  --color-black: #18181b;      /* 墨玉黑 - 主色、标题、按钮 */
+  --color-green: #00ff88;      /* 荧光绿 - 强调色、高亮、交互 */
+
+  /* Neutral Colors */
+  --color-white: #ffffff;      /* 纯白 - 卡片背景、内容区 */
+  --color-bg: #fafafa;         /* 云白 - 页面背景 */
+  --color-border: #e4e4e7;     /* 银灰 - 边框、分隔线 */
+  --color-gray: #71717a;       /* 岩灰 - 次要文字、说明 */
+  --color-text: #52525b;       /* 炭灰 - 正文文字 */
+
+  /* Alert Colors (谨慎使用) */
+  --color-error: #ef4444;      /* 警示红 */
+  --color-info: #3b82f6;       /* 信息蓝 */
+
+  /* Typography */
+  --font-cn: 'Noto Sans SC', '思源黑体 CN', '微软雅黑', sans-serif;
+  --font-en: 'DM Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'DM Mono', 'SF Mono', monospace;
+
+  /* Font Sizes */
+  --text-h1: 60pt;
+  --text-h2: 36pt;
+  --text-h3: 24pt;
+  --text-body: 16pt;
+  --text-small: 14pt;
+  --text-label: 12pt;
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-normal: 1.4;
+  --leading-relaxed: 1.6;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 40px;
+  --space-2xl: 60px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+  /* Transitions */
+  --transition-fast: 200ms ease-out;
+  --transition-normal: 300ms ease-out;
+}
