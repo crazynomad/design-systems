@@ -30,9 +30,29 @@
 
 **适用场景**：科技公司、互联网产品、现代商务演示
 
-**文件**：
-- `README.md` - 完整品牌指南
-- `variables.css` - CSS 变量定义
+---
+
+### 2. Oddity Archive / 不现实档案馆
+
+**目录**: `themes/oddity-archive/`
+
+FBI机密档案风格，将内容呈现为机密文件，营造神秘、专业、收藏价值的氛围。
+
+| 色彩 | HEX | 用途 |
+|------|-----|------|
+| Paper | `#F5F0E1` | 牛皮纸背景 |
+| Ink | `#1A1A1A` | 深墨文字 |
+| Brand Yellow | `#FFE500` | 品牌强调 |
+| Stamp Red | `#C41E3A` | 邮戳、警告 |
+
+**视觉特点**：
+- 打字机字体 (Special Elite)
+- 邮戳徽章系统
+- 纸张纹理 + 暗角晕染
+- 涂黑文字效果 (Redacted)
+- 回形针、咖啡渍装饰
+
+**适用场景**：创意电商、收藏品商店、神秘主题、复古档案风格
 
 ---
 
@@ -49,7 +69,11 @@
 design-systems/
 ├── README.md
 └── themes/
-    └── minimal-edge/
-        ├── README.md      # 品牌指南
-        └── variables.css  # CSS 变量
+    ├── minimal-edge/
+    │   ├── README.md
+    │   ├── variables.css
+    │   └── template.html
+    └── oddity-archive/
+        ├── README.md
+        └── variables.css
 ```

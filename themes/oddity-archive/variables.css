@@ -1,0 +1,165 @@
+/**
+ * Oddity Archive / 不现实档案馆
+ * FBI机密档案风格设计系统
+ * 来源: odditystore.net
+ */
+
+:root {
+  /* ===== Primary Colors ===== */
+  --color-paper: #F5F0E1;        /* 牛皮纸 - 主背景 */
+  --color-ink: #1A1A1A;          /* 深墨 - 主文字 */
+  --color-brand: #FFE500;        /* 品牌黄 - 强调、按钮 */
+  --color-stamp: #C41E3A;        /* 邮戳红 - 印章、警告 */
+
+  /* ===== Secondary Colors ===== */
+  --color-paper-dark: #E8E3D4;   /* 深纸色 - 分割、悬停 */
+  --color-paper-manila: #D4C8A8; /* 牛皮棕 - 档案色调 */
+  --color-ink-light: #4A4A4A;    /* 浅墨 - 次要文本 */
+  --color-ink-gray: #666666;     /* 灰墨 - 禁用、说明 */
+  --color-redacted: #1A1A1A;     /* 涂黑色 */
+
+  /* ===== Transparent Colors ===== */
+  --color-highlight: rgba(255, 229, 0, 0.4);   /* 黄色高亮 */
+  --color-vignette: rgba(139, 90, 43, 0.08);   /* 暗角晕染 */
+  --color-noise: rgba(0, 0, 0, 0.03);          /* 纸张纹理 */
+  --color-shadow: rgba(0, 0, 0, 0.15);         /* 阴影基色 */
+
+  /* ===== Typography - English ===== */
+  --font-typewriter: 'Special Elite', 'Courier Prime', monospace;
+  --font-mono: 'Courier Prime', 'Courier New', monospace;
+  --font-stamp: 'Black Ops One', 'Special Elite', monospace;
+
+  /* ===== Typography - Chinese ===== */
+  --font-serif-cn: 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+  --font-sans-cn: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-handwritten: 'Ma Shan Zheng', 'Homemade Apple', cursive;
+  --font-title-cn: 'ZCOOL XiaoWei', 'FangSong', 'STFangsong', serif;
+
+  /* ===== Font Sizes ===== */
+  --text-hero: 3.5rem;     /* 56px - 首页主标题 */
+  --text-h1: 2.5rem;       /* 40px - 页面标题 */
+  --text-h2: 1.5rem;       /* 24px - 区域标题 */
+  --text-h3: 1.25rem;      /* 20px - 卡片标题 */
+  --text-body: 1rem;       /* 16px - 正文 */
+  --text-small: 0.875rem;  /* 14px - 辅助文本 */
+  --text-label: 0.75rem;   /* 12px - 标签 */
+  --text-tiny: 0.65rem;    /* 10px - 文件号、印章 */
+
+  /* ===== Letter Spacing ===== */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.1em;
+  --tracking-wider: 0.15em;
+  --tracking-widest: 0.2em;
+
+  /* ===== Line Heights ===== */
+  --leading-none: 1;
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  /* ===== Spacing ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ===== Border ===== */
+  --border-thin: 1px solid var(--color-ink);
+  --border-medium: 2px solid var(--color-ink);
+  --border-thick: 4px solid var(--color-ink);
+  --border-dashed: 1px dashed var(--color-ink);
+
+  /* ===== Border Radius ===== */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-full: 50%;
+  --radius-clip: 15px;  /* 回形针圆角 */
+
+  /* ===== Shadows ===== */
+  --shadow-card: 4px 4px 15px rgba(0, 0, 0, 0.15);
+  --shadow-stamp: 4px 4px 0 rgba(0, 0, 0, 0.2);
+  --shadow-button: 4px 4px 0 var(--color-ink);
+  --shadow-photo: 0 10px 30px rgba(0, 0, 0, 0.15);
+  --shadow-photo-hover: 0 15px 40px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 10px rgba(196, 30, 58, 0.2);
+
+  /* ===== Transitions ===== */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.6s ease;
+
+  /* ===== Z-Index ===== */
+  --z-base: 0;
+  --z-card: 10;
+  --z-stamp: 20;
+  --z-modal: 100;
+  --z-tooltip: 200;
+
+  /* ===== Stamp Sizes ===== */
+  --stamp-sm: 4rem;
+  --stamp-md: 6rem;
+  --stamp-lg: 8rem;
+
+  /* ===== Rotations ===== */
+  --rotate-stamp: -15deg;
+  --rotate-badge: -2deg;
+  --rotate-clip: 15deg;
+}
+
+/* ===== Animation Keyframes ===== */
+
+@keyframes scanline {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes stamp-in {
+  0% { transform: scale(2) rotate(0deg); opacity: 0; }
+  60% { transform: scale(1.1) rotate(-10deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-15deg); opacity: 0.85; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  75% { transform: translateY(-5px); }
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px var(--color-brand); }
+  50% { box-shadow: 0 0 20px var(--color-brand); }
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
